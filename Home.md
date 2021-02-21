@@ -22,16 +22,30 @@
 * Informar as ações disponíveis, seus parâmetros e retornos.
 * Informa dependências, autor e versão
 
+### Browser
+* abrir URL
+* clicar
+* preencher
+
 ### Microsoft Exchange Server 2016 (Light mode)
+* Pesquisar mensagem com filtros por remetente, título, data, com anexo etc.
+* Baixar anexos
 
 ### Agenci@Net
+* Consultar NF-e para um destinatário e período
+* Baixar conjunto de NF-e XML geradas
 
 ### NF-e
+* Exportar como CSV
 
 ### Comando de Terminal
+* Executar com segurança comandos de terminal
 
 ### Unzip
+* Descompactar arquivos .zip, .tar, .gz etc.
 
 ### SMTP
+* Enviar e-mail
 
 ### Banco de Dados
+* Dar carga em tabela a partir de arquivo CSV
