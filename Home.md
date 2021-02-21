@@ -15,6 +15,7 @@
 * Armazenar e recupera segredos (senhas, certificados...) em banco criptografado
 * Visualizar logs e telas de execução
 * Monitorar o tempo de execução e recursos consumidos pelos robôs (individualmente e no total)
+* Importar certificado .p12
 
 ## Plugins
 
@@ -32,7 +33,7 @@
 * Baixar anexos
 
 ### Agenci@Net
-* Consultar NF-e para um destinatário e período
+* Consultar NF-e para um destinatário e **período**
 * Baixar conjunto de NF-e XML geradas
 
 ### NF-e
